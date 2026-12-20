@@ -1,0 +1,10 @@
+# Plain, neutral look for a lab tool
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#444444"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F4"
+textColor = "#1A1A1A"
